@@ -76,24 +76,30 @@ const developer = {
 
 ---
 
-### Contribution & Analytics
+### Grafik Aktivitas &amp; Analitik GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yogadinanta&theme=tokyo_night" width="92%" alt="Grafik Kontribusi Tahunan Yoga Dinanta" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yogadinanta&theme=tokyo_night" width="30%" alt="Repositori per Bahasa" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yogadinanta&theme=tokyo_night" width="30%" alt="Bahasa Commit Terbanyak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yogadinanta&theme=tokyo_night&utcOffset=8" width="30%" alt="Grafik Jam Produktif WITA (UTC+8)" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yogadinanta&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&title_color=0265FF&icon_color=0265FF&bg_color=0D1117" height="168" alt="Statistik GitHub Yoga Dinanta" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com?user=yogadinanta&theme=tokyonight&hide_border=true&ring=0265FF&fire=0265FF&currStreakLabel=0265FF&background=0D1117" height="168" alt="Grafik Streak Kontribusi GitHub" />
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph.svg" />
-    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph-dark.svg" width="100%" />
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph-dark.svg" width="96%" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogadinanta&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&title_color=0265FF&icon_color=0265FF&bg_color=0D1117" height="165" alt="Yoga Dinanta GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogadinanta&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&title_color=0265FF&bg_color=0D1117" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yogadinanta&theme=tokyonight&hide_border=true&ring=0265FF&fire=0265FF&currStreakLabel=0265FF&background=0D1117" alt="GitHub Streak Stats" />
 </p>
 
 <!-- Bottom Wave -->
