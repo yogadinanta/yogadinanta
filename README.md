@@ -1,96 +1,102 @@
-<!-- Header Banner -->
+<!-- Header Wave Banner -->
 <p align="center">
-  <img src="https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0265FF,50:1D4ED8,100:0F172A&text=Yoga%20Dinanta&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20CV.%20Leomang%20Technology&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Yoga Dinanta Banner" />
 </p>
 
-<div align="center">
-  <img src="https://rishavanand.github.io/static/images/greetings.gif" style="width: 100%;" />
-</div>
+<!-- Dynamic Typing Subtitle -->
+<p align="center">
+  <a href="https://github.com/yogadinanta">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=3200&pause=1100&color=0265FF&center=true&vCenter=true&width=640&lines=Building+Clean+%26+Fast+Web+Apps+with+Laravel+%26+Filament;Creator+of+JadiHero+%26+Minipul+Digital+Ecosystem;Next.js%2C+TypeScript+%26+Flutter+Craftsman+from+Bali" alt="Typing SVG" />
+  </a>
+</p>
 
-<h1 align="center">Hey 👋What's Up? I'Am Yoga</h1>
+<!-- Quick Connect & Badges -->
+<p align="center">
+  <a href="https://minipul.com/">
+    <img src="https://img.shields.io/badge/Minipul-Official_Web-0265FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Minipul Website" />
+  </a>
+  <a href="https://github.com/yogadinanta/jadihero">
+    <img src="https://img.shields.io/badge/JadiHero-Web_Studio-1E293B?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="JadiHero Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/Bali-Indonesia-059669?style=for-the-badge&logo=mapbox&logoColor=white" alt="Bali Indonesia" />
+  <img src="https://komarev.com/ghpvc/?username=yogadinanta&color=0265FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
-###
+---
 
-<h4 align="center">Technological Language</h4>
+### Tentang Saya
 
-###
+```ts
+const developer = {
+  name: "I Komang Yoga Dinanta",
+  location: "Sidemen, Karangasem, Bali, Indonesia",
+  company: "CV. Leomang Technology",
+  focus: ["Laravel 13 & Filament v5", "Next.js & TypeScript", "Payment Gateway H2H", "Shared Hosting Optimization"],
+  flagships: ["JadiHero", "Minipul"],
+  motto: "Together build Dream"
+};
+```
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://img.icons8.com/fluent/600/coreldraw-2021.png" height="60" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-</div>
+- Membangun produk web, sistem kasir/POS, payment gateway H2H, dan aplikasi bisnis yang cepat, bersih, dan mudah dirawat.
+- Mengutamakan arsitektur yang ringan & praktis di **Shared Hosting** maupun cloud modern.
+- Aktif mengembangkan ekosistem [**Minipul**](https://minipul.com/) dan platform jasa website [**JadiHero**](https://github.com/yogadinanta/jadihero).
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ps" height="40" alt="adobephotoshop logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ae" height="40" alt="adobeaftereffects logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ai" height="40" alt="adobeillustrator logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=stackoverflow" height="40" alt="stackoverflow logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vue" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-</div>
+### Tech Stack & Tools
 
+<p align="center">
+  <strong>Backend &amp; Database</strong><br />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,go,py,mysql,mongodb,firebase&theme=dark" alt="Backend and Database Skills" />
+</p>
 
+<p align="center">
+  <strong>Frontend &amp; Mobile</strong><br />
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,vue,tailwind,html,css,flutter,dart&theme=dark" alt="Frontend and Mobile Skills" />
+</p>
 
-###
+<p align="center">
+  <strong>DevOps, Design &amp; Creative</strong><br />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vscode,figma,ps,ai,ae&theme=dark" alt="Tools and Design Skills" />
+</p>
 
-<img src="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/snake.svg" alt="Snake animation" />
+---
 
-###
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yogadinanta&line=00ff00&point=00ff88&area=ccffcc&color=00ff00&bg_color=0d1117)](https://github.com/ashutosh00710/github-readme-activity-graph)
+### Proyek Pilihan
 
+| Proyek | Stack Utama | Deskripsi Singkat |
+| :--- | :--- | :--- |
+| [**JadiHero**](https://github.com/yogadinanta/jadihero) | `Laravel 13` `Filament v5` `Vanilla JS` `PWA` | Platform jasa pembuatan website dengan cek domain RDAP/DNS 40+ TLD, Visual CMS Editor, Checkout Payment Gateway, & Tracker proyek live. |
+| [**Minipul**](https://minipul.com/) | `PHP` `REST API` `H2H` | Ekosistem produk digital, payment gateway, & otomasi transaksi. |
+| [**bazarPOS**](https://github.com/yogadinanta/bazarPOS) | `Laravel` `Blade` `MySQL` | Sistem Point of Sale (kasir) berbasis web untuk manajemen penjualan & stok. |
+| [**sky_ubud_silverclass**](https://github.com/yogadinanta/sky_ubud_silverclass) | `Laravel` `Blade` | Website layanan & booking workshop kerajinan perak di Ubud, Bali. |
+| [**mystorage**](https://github.com/yogadinanta/mystorage) | `Next.js` `TypeScript` `MySQL` | Aplikasi manajemen penyimpanan file & data berbasis web modern. |
+| [**byconvert**](https://github.com/yogadinanta/byconvert) | `Dart / Flutter` `PHP API` | Aplikasi konversi mobile multiplatform dengan backend REST API PHP. |
+| [**Beyond-the-Ordinary-Portfolio**](https://github.com/yogadinanta/Beyond-the-Ordinary-Portfolio) | `HTML` `CSS` `UI Craft` | Eksplorasi antarmuka portofolio editorial modern & interaktif. |
 
+---
 
+### Contribution & Analytics
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph.svg" />
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/yogadinanta/yogadinanta/output/pacman-contribution-graph-dark.svg" width="100%" />
+  </picture>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogadinanta&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yogadinanta&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yogadinanta&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&title_color=0265FF&icon_color=0265FF&bg_color=0D1117" height="165" alt="Yoga Dinanta GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogadinanta&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&title_color=0265FF&bg_color=0D1117" height="165" alt="Top Languages" />
+</p>
 
-###
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yogadinanta&theme=tokyonight&hide_border=true&ring=0265FF&fire=0265FF&currStreakLabel=0265FF&background=0D1117" alt="GitHub Streak Stats" />
+</p>
+
+<!-- Bottom Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0F172A,100:0265FF&section=footer" width="100%" alt="Footer Wave" />
+</p>
