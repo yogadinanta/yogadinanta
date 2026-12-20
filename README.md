@@ -1,12 +1,12 @@
-<!-- Header Wave Banner -->
+<!-- Custom Top Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0265FF,50:1D4ED8,100:0F172A&text=Yoga%20Dinanta&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20CV.%20Leomang%20Technology&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Yoga Dinanta Banner" />
+  <img src="./assets/banner.jpg" width="100%" alt="I Komang Yoga Dinanta — Desain Grafis & Android Developer" />
 </p>
 
 <!-- Dynamic Typing Subtitle -->
 <p align="center">
   <a href="https://github.com/yogadinanta">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=3200&pause=1100&color=0265FF&center=true&vCenter=true&width=640&lines=Building+Clean+%26+Fast+Web+Apps+with+Laravel+%26+Filament;Creator+of+JadiHero+%26+Minipul+Digital+Ecosystem;Next.js%2C+TypeScript+%26+Flutter+Craftsman+from+Bali" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=3200&pause=1100&color=0265FF&center=true&vCenter=true&width=640&lines=Desain+Grafis+%26+Android+Developer;Building+Clean+%26+Fast+Web+Apps+with+Laravel+%26+Filament;Creator+of+JadiHero+%26+Minipul+Digital+Ecosystem" alt="Typing SVG" />
   </a>
 </p>
 
